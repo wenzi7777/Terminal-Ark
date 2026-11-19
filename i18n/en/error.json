@@ -193,7 +193,7 @@
   "error-loading-templates": "Failed to load configuration templates.",
   "error-loadout-invalid": "Loadout is invalid.",
   "error-loadout-item-depleted": "You've used up all of this item you brought into the dungeon.",
-  "error-loadout-slot-limit": "You can only bring a limited number of different item types into the dungeon.",
+  "error-loadout-slot-limit": "You can bind up to 3 items to terminal shortcuts.",
   "error-loot-tile-already-claimed": "This loot tile has already been claimed.",
   "error-lore-empty": "Dungeon archives are empty.",
   "error-lore-fetch-failed": "Failed to load dungeon archives.",
@@ -412,5 +412,7 @@
   "error-act-prerequisite-missing": "Complete the previous act first.",
   "error-tac-market-price-out-of-range": "The price is outside the recent market range.",
   "error-tac-problem-kind-unknown": "Unknown problem type.",
-  "error-fetch-failed": "Failed to load"
+  "error-fetch-failed": "Failed to load",
+  "error-shortcut-item-depleted": "You have none of this item left.",
+  "error-shortcut-used": "This shortcut has already been used this battle."
 }

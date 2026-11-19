@@ -193,7 +193,7 @@
   "error-loading-templates": "載入配置樣板失敗。",
   "error-loadout-invalid": "带入道具不合法。",
   "error-loadout-item-depleted": "这趟带入的这个道具已经用完了。",
-  "error-loadout-slot-limit": "带入地下城的道具种类数量已达上限。",
+  "error-loadout-slot-limit": "移动式终端快捷键最多绑定 3 种物品。",
   "error-loot-tile-already-claimed": "此战利品格已被领取。",
   "error-lore-empty": "地下城密录内容为空。",
   "error-lore-fetch-failed": "无法读取地下城密录。",
@@ -412,5 +412,7 @@
   "error-act-prerequisite-missing": "请先完成上一幕。",
   "error-tac-market-price-out-of-range": "价格超出近期成交行情的合理范围。",
   "error-tac-problem-kind-unknown": "没有这种题型。",
-  "error-fetch-failed": "读取失败"
+  "error-fetch-failed": "读取失败",
+  "error-shortcut-item-depleted": "背包里已经没有这个物品了。",
+  "error-shortcut-used": "这个快捷键本场战斗已经用过了。"
 }

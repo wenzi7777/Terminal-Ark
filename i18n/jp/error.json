@@ -193,7 +193,7 @@
   "error-loading-templates": "構成テンプレートの読み込みに失敗しました。",
   "error-loadout-invalid": "持ち込みアイテムが無効です。",
   "error-loadout-item-depleted": "持ち込んだこのアイテムは使い切りました。",
-  "error-loadout-slot-limit": "地下城に持ち込めるアイテムの種類数には上限があります。",
+  "error-loadout-slot-limit": "携帯端末ショートカットに登録できるアイテムは最大3種類です。",
   "error-loot-tile-already-claimed": "このルートタイルは既に取得済みです。",
   "error-lore-empty": "ダンジョン秘録の内容が空です。",
   "error-lore-fetch-failed": "ダンジョン秘録を読み取れませんでした。",
@@ -412,5 +412,7 @@
   "error-act-prerequisite-missing": "先に前の幕を完了してください。",
   "error-tac-market-price-out-of-range": "価格が最近の取引相場の範囲外です。",
   "error-tac-problem-kind-unknown": "この問題タイプはありません。",
-  "error-fetch-failed": "読み込みに失敗しました"
+  "error-fetch-failed": "読み込みに失敗しました",
+  "error-shortcut-item-depleted": "バッグにこのアイテムが残っていません。",
+  "error-shortcut-used": "このショートカットはこの戦闘で使用済みです。"
 }
