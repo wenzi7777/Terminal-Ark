@@ -414,5 +414,11 @@
   "error-tac-problem-kind-unknown": "沒有這種題型。",
   "error-fetch-failed": "讀取失敗",
   "error-shortcut-item-depleted": "背包裡已經沒有這個物品了。",
-  "error-shortcut-used": "這個捷徑本場戰鬥已經用過了。"
+  "error-shortcut-used": "這個捷徑本場戰鬥已經用過了。",
+  "error-story-battle-required": "要先打贏這一幕前面的劇情戰鬥。",
+  "error-story-battle-not-found": "找不到這場劇情戰鬥。",
+  "error-story-battle-run-missing": "找不到這次的戰鬥紀錄。",
+  "error-story-battle-wave-invalid": "戰鬥資料有誤，請重新挑戰。",
+  "error-battle-not-active": "這場戰鬥已經結束。",
+  "error-encounter-survive-turns-invalid": "戰鬥設定有誤。"
 }

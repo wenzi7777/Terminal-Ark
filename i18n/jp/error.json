@@ -414,5 +414,11 @@
   "error-tac-problem-kind-unknown": "この問題タイプはありません。",
   "error-fetch-failed": "読み込みに失敗しました",
   "error-shortcut-item-depleted": "バッグにこのアイテムが残っていません。",
-  "error-shortcut-used": "このショートカットはこの戦闘で使用済みです。"
+  "error-shortcut-used": "このショートカットはこの戦闘で使用済みです。",
+  "error-story-battle-required": "この幕の前のストーリーバトルに勝利してください。",
+  "error-story-battle-not-found": "ストーリーバトルが見つかりません。",
+  "error-story-battle-run-missing": "戦闘記録が見つかりません。",
+  "error-story-battle-wave-invalid": "戦闘データに誤りがあります。再挑戦してください。",
+  "error-battle-not-active": "この戦闘はすでに終了しています。",
+  "error-encounter-survive-turns-invalid": "戦闘設定に誤りがあります。"
 }

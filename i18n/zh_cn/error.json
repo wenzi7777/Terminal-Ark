@@ -414,5 +414,11 @@
   "error-tac-problem-kind-unknown": "没有这种题型。",
   "error-fetch-failed": "读取失败",
   "error-shortcut-item-depleted": "背包里已经没有这个物品了。",
-  "error-shortcut-used": "这个快捷键本场战斗已经用过了。"
+  "error-shortcut-used": "这个快捷键本场战斗已经用过了。",
+  "error-story-battle-required": "要先打赢这一幕前面的剧情战斗。",
+  "error-story-battle-not-found": "找不到这场剧情战斗。",
+  "error-story-battle-run-missing": "找不到这次的战斗记录。",
+  "error-story-battle-wave-invalid": "战斗数据有误，请重新挑战。",
+  "error-battle-not-active": "这场战斗已经结束。",
+  "error-encounter-survive-turns-invalid": "战斗设置有误。"
 }

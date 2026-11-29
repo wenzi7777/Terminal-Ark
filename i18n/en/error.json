@@ -414,5 +414,11 @@
   "error-tac-problem-kind-unknown": "Unknown problem type.",
   "error-fetch-failed": "Failed to load",
   "error-shortcut-item-depleted": "You have none of this item left.",
-  "error-shortcut-used": "This shortcut has already been used this battle."
+  "error-shortcut-used": "This shortcut has already been used this battle.",
+  "error-story-battle-required": "Win the story battle before this act first.",
+  "error-story-battle-not-found": "Story battle not found.",
+  "error-story-battle-run-missing": "Battle record not found.",
+  "error-story-battle-wave-invalid": "Battle data is invalid. Please retry.",
+  "error-battle-not-active": "This battle has already ended.",
+  "error-encounter-survive-turns-invalid": "Invalid battle settings."
 }
