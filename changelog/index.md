@@ -1,6 +1,7 @@
 # Terminal Ark Changelog Index
 
 ### App Bundle & Server Bundle Updates List
+- **v1.0.7** *(Public Stable)* — [Changelog](./1.0.7ps/changelog.md)
 - **v1.0.6** *(Public Stable)* — [Changelog](./1.0.6ps/changelog.md)
 - **v1.0.5** *(Public Stable)* — [Changelog](./1.0.5ps/changelog.md)
 - **v1.0.4** *(Public Stable)* — [Changelog](./1.0.4ps/changelog.md)
