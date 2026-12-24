@@ -1654,5 +1654,22 @@
   "glossary-card-type-skill-description": "防御、抽牌、施加状态等辅助用的牌。",
   "glossary-card-type-power-description": "打出后安装成持续效果，整场战斗都有效。",
   "glossary-card-type-virus-description": "敌人塞进你牌组的负面牌，会占用手牌，有些还有额外惩罚。",
-  "glossary-card-type-noise-description": "没有作用的状态牌，只会占用手牌。"
+  "glossary-card-type-noise-description": "没有作用的状态牌，只会占用手牌。",
+  "signal-dive-event-enemy-move": "{{enemy}}使用了「{{move}}」",
+  "battle3d-loading": "正在加载 3D 战场",
+  "battle3d-menu": "菜单",
+  "battle3d-negated": "抵消",
+  "battle3d-protocols": "协议",
+  "battle3d-speed": "演出速度",
+  "battle3d-start-2d": "先用 2D 开始",
+  "battle3d-target": "目标：{{target}}",
+  "battle3d-turn": "第 {{turn}} 回合",
+  "battle3d-unavailable": "无法加载 3D 战场，已改用 2D 画面",
+  "battle3d-use-2d": "2D 画面",
+  "battle3d-use-3d": "3D 画面",
+  "signal-dive-gained-title": "获得内容",
+  "signal-dive-gained-cards": "加入牌组的卡牌",
+  "signal-dive-gained-upgraded": "升级的卡牌",
+  "signal-dive-gained-protocols": "获得的协议",
+  "signal-dive-gained-tuners": "获得的调谐器"
 }

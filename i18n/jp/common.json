@@ -3379,5 +3379,10 @@
   "terminal-shortcuts-depleted-hint": "バッグに残っていないショートカットがあります。戦闘中は使えません。",
   "terminal-shortcuts-battle-hint": "戦闘ごとに1回使え、使ったときにバッグから1個消費します。",
   "terminal-shortcut-none-owned": "在庫なし",
-  "terminal-shortcut-used": "使用済み"
+  "terminal-shortcut-used": "使用済み",
+  "view-hero-model": "モデルを表示",
+  "hero-model-motion": "モーション",
+  "hero-model-idle": "待機",
+  "hero-model-attack": "攻撃",
+  "hero-model-victory": "勝利"
 }

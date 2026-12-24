@@ -3379,5 +3379,10 @@
   "terminal-shortcuts-depleted-hint": "Some shortcut items are out of stock and cannot be used in battle.",
   "terminal-shortcuts-battle-hint": "Each can be used once per battle and takes 1 from your backpack when used.",
   "terminal-shortcut-none-owned": "None left",
-  "terminal-shortcut-used": "Used"
+  "terminal-shortcut-used": "Used",
+  "view-hero-model": "View Model",
+  "hero-model-motion": "Motion",
+  "hero-model-idle": "Idle",
+  "hero-model-attack": "Attack",
+  "hero-model-victory": "Victory"
 }

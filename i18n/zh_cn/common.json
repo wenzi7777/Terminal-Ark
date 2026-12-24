@@ -3379,5 +3379,10 @@
   "terminal-shortcuts-depleted-hint": "部分快捷键物品背包里已经没有，战斗中无法使用。",
   "terminal-shortcuts-battle-hint": "每场战斗各可用一次，使用时从背包扣 1 个。",
   "terminal-shortcut-none-owned": "背包没有",
-  "terminal-shortcut-used": "本场已用"
+  "terminal-shortcut-used": "本场已用",
+  "view-hero-model": "查看模型",
+  "hero-model-motion": "动作",
+  "hero-model-idle": "待机",
+  "hero-model-attack": "攻击",
+  "hero-model-victory": "胜利"
 }

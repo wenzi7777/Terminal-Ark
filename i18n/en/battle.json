@@ -1654,5 +1654,22 @@
   "glossary-card-type-skill-description": "Utility cards for defence, drawing, applying statuses and more.",
   "glossary-card-type-power-description": "Played once to install a lasting effect for the rest of the battle.",
   "glossary-card-type-virus-description": "Harmful cards enemies slip into your deck. They clog your hand and some carry extra penalties.",
-  "glossary-card-type-noise-description": "Status cards that do nothing but take up space in your hand."
+  "glossary-card-type-noise-description": "Status cards that do nothing but take up space in your hand.",
+  "signal-dive-event-enemy-move": "{{enemy}} used {{move}}",
+  "battle3d-loading": "Loading 3D battlefield",
+  "battle3d-menu": "Menu",
+  "battle3d-negated": "Negated",
+  "battle3d-protocols": "Protocols",
+  "battle3d-speed": "Animation speed",
+  "battle3d-start-2d": "Start in 2D",
+  "battle3d-target": "Target: {{target}}",
+  "battle3d-turn": "Turn {{turn}}",
+  "battle3d-unavailable": "The 3D battlefield could not be loaded. Switched to 2D.",
+  "battle3d-use-2d": "2D view",
+  "battle3d-use-3d": "3D view",
+  "signal-dive-gained-title": "Obtained",
+  "signal-dive-gained-cards": "Cards added to your deck",
+  "signal-dive-gained-upgraded": "Upgraded cards",
+  "signal-dive-gained-protocols": "Protocols obtained",
+  "signal-dive-gained-tuners": "Tuners obtained"
 }

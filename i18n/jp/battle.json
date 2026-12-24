@@ -1654,5 +1654,22 @@
   "glossary-card-type-skill-description": "防御・ドロー・状態付与などの補助カード。",
   "glossary-card-type-power-description": "使用すると持続効果として導入され、戦闘中ずっと有効です。",
   "glossary-card-type-virus-description": "敵がデッキに混ぜ込む有害なカード。手札を圧迫し、追加のペナルティを持つものもあります。",
-  "glossary-card-type-noise-description": "効果を持たず、手札を圧迫するだけの状態カード。"
+  "glossary-card-type-noise-description": "効果を持たず、手札を圧迫するだけの状態カード。",
+  "signal-dive-event-enemy-move": "{{enemy}}の「{{move}}」",
+  "battle3d-loading": "3Dバトルフィールドを読み込み中",
+  "battle3d-menu": "メニュー",
+  "battle3d-negated": "無効化",
+  "battle3d-protocols": "協定",
+  "battle3d-speed": "演出速度",
+  "battle3d-start-2d": "2Dで始める",
+  "battle3d-target": "目標：{{target}}",
+  "battle3d-turn": "ターン {{turn}}",
+  "battle3d-unavailable": "3Dバトルフィールドを読み込めないため、2D表示に切り替えました",
+  "battle3d-use-2d": "2D表示",
+  "battle3d-use-3d": "3D表示",
+  "signal-dive-gained-title": "入手内容",
+  "signal-dive-gained-cards": "デッキに加わったカード",
+  "signal-dive-gained-upgraded": "強化されたカード",
+  "signal-dive-gained-protocols": "入手したプロトコル",
+  "signal-dive-gained-tuners": "入手したチューナー"
 }
