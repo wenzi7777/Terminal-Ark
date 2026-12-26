@@ -9,7 +9,7 @@
 
 [Japanese 日本語](/readme-i18n/README_ZH_CN.md)
 
-*Terminal Ark is a text-driven sci-fi RPG designed for a relaxed experience suitable for long-term play.*
+*Terminal Ark is a sci-fi online RPG with 3D characters and turn-based card battles, designed for a relaxed experience suitable for long-term play.*
 
 Players can manage their characters, squads, and equipment, progress through story chapters, and explore dungeons. The game supports both solo play and cooperative play with up to two other players, featuring card-based, turn-based combat. Battle outcomes are closely tied to character builds, equipment affixes, and tactical decisions—every choice can influence the flow of combat.
 

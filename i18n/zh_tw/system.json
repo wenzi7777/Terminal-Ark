@@ -11,6 +11,7 @@
   "hacking-neural-networks": "駭入神經網路",
   "hacking-neural-networks-lore": "駭入神經網路，借助分布式算力進行挖礦，以取得加密貨幣。需要 雜湊處理器。",
   "hijack-about": "關於本系統",
+  "hijack-pity-rule": "累積 {{max}} 抽都沒有 4★ 英雄時，下一次在加密頻道抽取必定獲得一位。標準頻道的抽取也會累積，但只有加密頻道會觸發。",
   "hijack-pool-until": "有效至 {{date}}",
   "hijack-primary-token": "頻道代幣",
   "log-damage-blocked": "（格擋了 {{blocked}}）",

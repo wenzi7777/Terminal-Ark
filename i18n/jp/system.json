@@ -11,6 +11,7 @@
   "hacking-neural-networks": "ニューラルネットワークのハッキング",
   "hacking-neural-networks-lore": "ニューラルネットワークをハッキングし、分散型算力でマイニングして暗号通貨を取得します。ハッシュプロセッサが必要です。",
   "hijack-about": "このシステムについて",
+  "hijack-pity-rule": "4★ヒーローが出ないまま{{max}}回に達すると、次に暗号化チャンネルで引いたとき必ず1人獲得します。標準チャンネルの回数も加算されますが、発動するのは暗号化チャンネルだけです。",
   "hijack-pool-until": "有効期限 {{date}}",
   "hijack-primary-token": "チャンネルトークン",
   "log-damage-blocked": "（{{blocked}} ブロックしました）",

@@ -11,6 +11,7 @@
   "hacking-neural-networks": "Hacking Neural Networks",
   "hacking-neural-networks-lore": "Hacking neural networks and using distributed computing power to mine cryptocurrencies. Need Hash Processors.",
   "hijack-about": "About this system",
+  "hijack-pity-rule": "Reach {{max}} pulls without a 4★ hero and your next Encrypted Channel pull guarantees one. Standard Channel pulls count toward this, but only the Encrypted Channel triggers it.",
   "hijack-pool-until": "Available until {{date}}",
   "hijack-primary-token": "Channel token",
   "log-damage-blocked": "(blocked {{blocked}})",

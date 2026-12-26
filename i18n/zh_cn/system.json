@@ -11,6 +11,7 @@
   "hacking-neural-networks": "骇入神经网络",
   "hacking-neural-networks-lore": "骇入神经网络, 借助分布式算力进行挖矿, 以取得加密货币. 需要 杂凑处理器.",
   "hijack-about": "关于本系统",
+  "hijack-pity-rule": "累积 {{max}} 抽都没有 4★ 英雄时，下一次在加密频道抽取必定获得一位。标准频道的抽取也会累积，但只有加密频道会触发。",
   "hijack-pool-until": "有效至 {{date}}",
   "hijack-primary-token": "频道代币",
   "log-damage-blocked": "（格挡了 {{blocked}}）",
