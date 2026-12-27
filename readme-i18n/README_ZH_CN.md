@@ -47,28 +47,17 @@ Terminal Ark 打开浏览器就能玩，不用下载。部分内容来自玩家�
 ### 游戏截图
 
 #### 桌面端
-<img src="/resources/images/screenshots/Desktop_1.png" style="width:50%;" alt="Terminal Ark Desktop 1">
-<img src="/resources/images/screenshots/Desktop_2.png" style="width:50%;" alt="Terminal Ark Desktop 2">
-<img src="/resources/images/screenshots/Desktop_3.png" style="width:50%;" alt="Terminal Ark Desktop 3">
-<img src="/resources/images/screenshots/Desktop_4.png" style="width:50%;" alt="Terminal Ark Desktop 4">
-<img src="/resources/images/screenshots/Desktop_5.png" style="width:50%;" alt="Terminal Ark Desktop 5">
-<img src="/resources/images/screenshots/Desktop_6.png" style="width:50%;" alt="Terminal Ark Desktop 6">
-<img src="/resources/images/screenshots/Desktop_7.png" style="width:50%;" alt="Terminal Ark Desktop 7">
-<img src="/resources/images/screenshots/Desktop_8.png" style="width:50%;" alt="Terminal Ark Desktop 8">
-<img src="/resources/images/screenshots/Desktop_9.png" style="width:50%;" alt="Terminal Ark Desktop 9">
-<img src="/resources/images/screenshots/Desktop_10.png" style="width:50%;" alt="Terminal Ark Desktop 10">
+<img src="/resources/images/screenshots/Desktop_1.png" style="width:49%;" width="49%" alt="Terminal Ark - Wasteland base">
+<img src="/resources/images/screenshots/Desktop_2.png" style="width:49%;" width="49%" alt="Terminal Ark - Reception room">
+<img src="/resources/images/screenshots/Desktop_3.png" style="width:49%;" width="49%" alt="Terminal Ark - Home screen">
+<img src="/resources/images/screenshots/Desktop_4.png" style="width:49%;" width="49%" alt="Terminal Ark - Heroes">
 
 #### 移动端
-<img src="/resources/images/screenshots/Mobile_1.png" style="width:50%;" alt="Terminal Ark Mobile 1">
-<img src="/resources/images/screenshots/Mobile_2.png" style="width:50%;" alt="Terminal Ark Mobile 2">
-<img src="/resources/images/screenshots/Mobile_3.png" style="width:50%;" alt="Terminal Ark Mobile 3">
-<img src="/resources/images/screenshots/Mobile_4.png" style="width:50%;" alt="Terminal Ark Mobile 4">
-<img src="/resources/images/screenshots/Mobile_5.png" style="width:50%;" alt="Terminal Ark Mobile 5">
-<img src="/resources/images/screenshots/Mobile_6.png" style="width:50%;" alt="Terminal Ark Mobile 6">
-<img src="/resources/images/screenshots/Mobile_7.png" style="width:50%;" alt="Terminal Ark Mobile 7">
-<img src="/resources/images/screenshots/Mobile_8.png" style="width:50%;" alt="Terminal Ark Mobile 8">
-<img src="/resources/images/screenshots/Mobile_9.png" style="width:50%;" alt="Terminal Ark Mobile 9">
-<img src="/resources/images/screenshots/Mobile_10.png" style="width:50%;" alt="Terminal Ark Mobile 10">
+<img src="/resources/images/screenshots/Mobile_1.png" style="width:19%;" width="19%" alt="Terminal Ark - Home screen">
+<img src="/resources/images/screenshots/Mobile_2.png" style="width:19%;" width="19%" alt="Terminal Ark - Card battle">
+<img src="/resources/images/screenshots/Mobile_3.png" style="width:19%;" width="19%" alt="Terminal Ark - Dungeon exploration">
+<img src="/resources/images/screenshots/Mobile_4.png" style="width:19%;" width="19%" alt="Terminal Ark - AFK">
+<img src="/resources/images/screenshots/Mobile_5.png" style="width:19%;" width="19%" alt="Terminal Ark - Inventory">
 
 ### 贡献者
 <a href="https://github.com/wenzi7777/Terminal-Ark/graphs/contributors">
