@@ -47,17 +47,17 @@ Terminal Ark の保守を手伝いたい方、新しいコンテンツを追加�
 ### スクリーンショット
 
 #### デスクトップ
-<img src="/resources/images/screenshots/Desktop_1.png" style="width:49%;" width="49%" alt="Terminal Ark - Wasteland base">
-<img src="/resources/images/screenshots/Desktop_2.png" style="width:49%;" width="49%" alt="Terminal Ark - Reception room">
-<img src="/resources/images/screenshots/Desktop_3.png" style="width:49%;" width="49%" alt="Terminal Ark - Home screen">
-<img src="/resources/images/screenshots/Desktop_4.png" style="width:49%;" width="49%" alt="Terminal Ark - Heroes">
+<img src="/resources/images/screenshots/Desktop_1.png" style="width:48%;" width="48%" alt="Terminal Ark - Wasteland base">
+<img src="/resources/images/screenshots/Desktop_2.png" style="width:48%;" width="48%" alt="Terminal Ark - Reception room">
+<img src="/resources/images/screenshots/Desktop_3.png" style="width:48%;" width="48%" alt="Terminal Ark - Home screen">
+<img src="/resources/images/screenshots/Desktop_4.png" style="width:48%;" width="48%" alt="Terminal Ark - Heroes">
 
 #### モバイル
-<img src="/resources/images/screenshots/Mobile_1.png" style="width:19%;" width="19%" alt="Terminal Ark - Home screen">
-<img src="/resources/images/screenshots/Mobile_2.png" style="width:19%;" width="19%" alt="Terminal Ark - Card battle">
-<img src="/resources/images/screenshots/Mobile_3.png" style="width:19%;" width="19%" alt="Terminal Ark - Dungeon exploration">
-<img src="/resources/images/screenshots/Mobile_4.png" style="width:19%;" width="19%" alt="Terminal Ark - AFK">
-<img src="/resources/images/screenshots/Mobile_5.png" style="width:19%;" width="19%" alt="Terminal Ark - Inventory">
+<img src="/resources/images/screenshots/Mobile_1.png" style="width:18%;" width="18%" alt="Terminal Ark - Home screen">
+<img src="/resources/images/screenshots/Mobile_2.png" style="width:18%;" width="18%" alt="Terminal Ark - Card battle">
+<img src="/resources/images/screenshots/Mobile_3.png" style="width:18%;" width="18%" alt="Terminal Ark - Dungeon exploration">
+<img src="/resources/images/screenshots/Mobile_4.png" style="width:18%;" width="18%" alt="Terminal Ark - AFK">
+<img src="/resources/images/screenshots/Mobile_5.png" style="width:18%;" width="18%" alt="Terminal Ark - Inventory">
 
 ### コントリビューター
 <a href="https://github.com/wenzi7777/Terminal-Ark/graphs/contributors">
