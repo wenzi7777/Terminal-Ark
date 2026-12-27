@@ -47,17 +47,27 @@ Terminal Ark 打开浏览器就能玩，不用下载。部分内容来自玩家�
 ### 游戏截图
 
 #### 桌面端
-<img src="/resources/images/screenshots/Desktop_1.png" style="width:48%;" width="48%" alt="Terminal Ark - Wasteland base">
-<img src="/resources/images/screenshots/Desktop_2.png" style="width:48%;" width="48%" alt="Terminal Ark - Reception room">
-<img src="/resources/images/screenshots/Desktop_3.png" style="width:48%;" width="48%" alt="Terminal Ark - Home screen">
-<img src="/resources/images/screenshots/Desktop_4.png" style="width:48%;" width="48%" alt="Terminal Ark - Heroes">
+<table>
+<tr>
+<td><img src="/resources/images/screenshots/Desktop_1.png" alt="Terminal Ark - Wasteland base"></td>
+<td><img src="/resources/images/screenshots/Desktop_2.png" alt="Terminal Ark - Reception room"></td>
+</tr>
+<tr>
+<td><img src="/resources/images/screenshots/Desktop_3.png" alt="Terminal Ark - Home screen"></td>
+<td><img src="/resources/images/screenshots/Desktop_4.png" alt="Terminal Ark - Heroes"></td>
+</tr>
+</table>
 
 #### 移动端
-<img src="/resources/images/screenshots/Mobile_1.png" style="width:18%;" width="18%" alt="Terminal Ark - Home screen">
-<img src="/resources/images/screenshots/Mobile_2.png" style="width:18%;" width="18%" alt="Terminal Ark - Card battle">
-<img src="/resources/images/screenshots/Mobile_3.png" style="width:18%;" width="18%" alt="Terminal Ark - Dungeon exploration">
-<img src="/resources/images/screenshots/Mobile_4.png" style="width:18%;" width="18%" alt="Terminal Ark - AFK">
-<img src="/resources/images/screenshots/Mobile_5.png" style="width:18%;" width="18%" alt="Terminal Ark - Inventory">
+<table>
+<tr>
+<td><img src="/resources/images/screenshots/Mobile_1.png" alt="Terminal Ark - Home screen"></td>
+<td><img src="/resources/images/screenshots/Mobile_2.png" alt="Terminal Ark - Card battle"></td>
+<td><img src="/resources/images/screenshots/Mobile_3.png" alt="Terminal Ark - Dungeon exploration"></td>
+<td><img src="/resources/images/screenshots/Mobile_4.png" alt="Terminal Ark - AFK"></td>
+<td><img src="/resources/images/screenshots/Mobile_5.png" alt="Terminal Ark - Inventory"></td>
+</tr>
+</table>
 
 ### 贡献者
 <a href="https://github.com/wenzi7777/Terminal-Ark/graphs/contributors">
