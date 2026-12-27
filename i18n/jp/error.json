@@ -420,5 +420,15 @@
   "error-story-battle-run-missing": "戦闘記録が見つかりません。",
   "error-story-battle-wave-invalid": "戦闘データに誤りがあります。再挑戦してください。",
   "error-battle-not-active": "この戦闘はすでに終了しています。",
-  "error-encounter-survive-turns-invalid": "戦闘設定に誤りがあります。"
+  "error-encounter-survive-turns-invalid": "戦闘設定に誤りがあります。",
+  "error-feature-not-available": "この機能は現在利用できません。",
+  "error-mission-nothing-to-claim": "受け取れる報酬はありません。",
+  "error-invalid-lock-target": "このアイテムはロックできません。",
+  "error-cache-sync-daily-limit": "Cache による同期率回復は本日の上限に達しました。",
+  "error-overclocking-queue-full": "オーバークロックの予約がいっぱいです。後でもう一度お試しください。",
+  "error-compiler-item-not-accepted": "このアイテムは変換できません。",
+  "error-compiler-rate-changed": "レートが悪化したため取り消しました。アイテムは消費されていません。新しい予想を確認してください。",
+  "error-insufficient-items-or-items-locked": "アイテムが不足しているか、ロックされています。",
+  "error-invalid-parameters": "リクエストが無効です。",
+  "error-afk-sync-finish-not-available": "この AFK は同期率で完了できません。"
 }

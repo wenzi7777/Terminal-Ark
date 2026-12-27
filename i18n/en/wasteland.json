@@ -118,5 +118,20 @@
   "wasteland-strategy-current": "Current",
   "wasteland-strategy-select": "Select",
   "wasteland-pause-reason-no-agent": "Assign an agent",
-  "wasteland-pause-reason-no-power": "Insufficient power"
+  "wasteland-pause-reason-no-power": "Insufficient power",
+  "signal-lock": "Signal Lock",
+  "signal-lock-none": "No target selected",
+  "signal-lock-progress": "{{current}} / {{goal}} h",
+  "signal-lock-not-here": "No progress at this location",
+  "signal-lock-counts-here": "Progresses at this location",
+  "signal-lock-change": "Change",
+  "signal-lock-select": "Choose target",
+  "signal-lock-clear": "Clear target",
+  "signal-lock-completed": "Signal Lock complete: {{item}}",
+  "signal-lock-hint": "Pick a target and run AFK where it can drop. When the hours are filled, you get one guaranteed. Time skipped with sync counts too. Each target keeps its own progress when you switch.",
+  "afk-sync-finish": "Use Overload Attunement",
+  "afk-sync-finished": "AFK finished. {{cost}} sync spent.",
+  "overclocking-switch-to-sync": "Switch to Overload Attunement",
+  "overclocking-switch-to-overclock": "Switch to Overclocking",
+  "afk-sync-finish-hint": "Spend neural sync to finish this AFK now"
 }

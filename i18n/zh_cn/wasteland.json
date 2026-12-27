@@ -118,5 +118,20 @@
   "wasteland-strategy-current": "当前策略",
   "wasteland-strategy-select": "选择",
   "wasteland-pause-reason-no-agent": "需要派驻代理人",
-  "wasteland-pause-reason-no-power": "供电不足"
+  "wasteland-pause-reason-no-power": "供电不足",
+  "signal-lock": "讯号锁定",
+  "signal-lock-none": "尚未选择目标",
+  "signal-lock-progress": "{{current}} / {{goal}} 小时",
+  "signal-lock-not-here": "这个地点不会累积进度",
+  "signal-lock-counts-here": "这个地点会累积进度",
+  "signal-lock-change": "更改",
+  "signal-lock-select": "选择目标",
+  "signal-lock-clear": "取消锁定",
+  "signal-lock-completed": "讯号锁定完成，获得 {{item}}",
+  "signal-lock-hint": "选一个目标，在会掉落它的地点挂机累积时数，达标时保证获得一个。用同步率跳过的时间也会累积。更换目标时，各目标的进度都会保留。",
+  "afk-sync-finish": "使用超载同调",
+  "afk-sync-finished": "AFK 已完成，消耗 {{cost}} 同步率",
+  "overclocking-switch-to-sync": "转换成超载同调",
+  "overclocking-switch-to-overclock": "转换成超频计算",
+  "afk-sync-finish-hint": "消耗神经连接同步率立刻完成本次 AFK"
 }

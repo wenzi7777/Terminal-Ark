@@ -118,5 +118,20 @@
   "wasteland-strategy-current": "現在の戦略",
   "wasteland-strategy-select": "選択",
   "wasteland-pause-reason-no-agent": "エージェントの配置が必要",
-  "wasteland-pause-reason-no-power": "電力不足"
+  "wasteland-pause-reason-no-power": "電力不足",
+  "signal-lock": "信号ロック",
+  "signal-lock-none": "目標が未選択です",
+  "signal-lock-progress": "{{current}} / {{goal}} 時間",
+  "signal-lock-not-here": "この場所では進行しません",
+  "signal-lock-counts-here": "この場所で進行します",
+  "signal-lock-change": "変更",
+  "signal-lock-select": "目標を選ぶ",
+  "signal-lock-clear": "ロックを解除",
+  "signal-lock-completed": "信号ロック完了：{{item}} を獲得",
+  "signal-lock-hint": "目標を一つ選び、それがドロップする場所で AFK を行うと時間が貯まり、達成時に必ず一つ入手できます。同期率で省略した時間も貯まります。目標を変更しても、それぞれの進行状況は残ります。",
+  "afk-sync-finish": "オーバーロード同調を使用",
+  "afk-sync-finished": "AFK が完了しました。同期率を {{cost}} 消費しました。",
+  "overclocking-switch-to-sync": "オーバーロード同調に切り替え",
+  "overclocking-switch-to-overclock": "オーバークロックに切り替え",
+  "afk-sync-finish-hint": "神経接続の同期率を消費して、この AFK を今すぐ完了します"
 }

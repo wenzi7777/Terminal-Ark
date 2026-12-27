@@ -420,5 +420,15 @@
   "error-story-battle-run-missing": "Battle record not found.",
   "error-story-battle-wave-invalid": "Battle data is invalid. Please retry.",
   "error-battle-not-active": "This battle has already ended.",
-  "error-encounter-survive-turns-invalid": "Invalid battle settings."
+  "error-encounter-survive-turns-invalid": "Invalid battle settings.",
+  "error-feature-not-available": "This feature is not available right now.",
+  "error-mission-nothing-to-claim": "There is nothing to claim.",
+  "error-invalid-lock-target": "This item cannot be locked on.",
+  "error-cache-sync-daily-limit": "You have reached the daily limit for restoring sync with Cache.",
+  "error-overclocking-queue-full": "The overclocking queue is full. Try again later.",
+  "error-compiler-item-not-accepted": "The compiler does not accept this item.",
+  "error-compiler-rate-changed": "The rate just got worse, so this was cancelled and no items were taken. Check the new estimate and try again.",
+  "error-insufficient-items-or-items-locked": "Not enough items, or the items are locked.",
+  "error-invalid-parameters": "Invalid request.",
+  "error-afk-sync-finish-not-available": "This AFK cannot be finished with sync."
 }

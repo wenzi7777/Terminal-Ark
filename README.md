@@ -7,22 +7,21 @@
 
 [Simplified Chinese 简体中文](/readme-i18n/README_ZH_CN.md)
 
-[Japanese 日本語](/readme-i18n/README_ZH_CN.md)
+[Japanese 日本語](/readme-i18n/README_JP.md)
 
-*Terminal Ark is a sci-fi online RPG with 3D characters and turn-based card battles, designed for a relaxed experience suitable for long-term play.*
+*Terminal Ark is an online RPG where you live, build and trade with other players in a post-apocalyptic city.*
 
-Players can manage their characters, squads, and equipment, progress through story chapters, and explore dungeons. The game supports both solo play and cooperative play with up to two other players, featuring card-based, turn-based combat. Battle outcomes are closely tied to character builds, equipment affixes, and tactical decisions—every choice can influence the flow of combat.
+**Trade with other players.** Set up a stall on the player market to sell the materials and gear you do not need, and buy what other players have made. Equipment comes in several rarities with random affixes, so no two pieces are quite the same.
 
-The game supports long-term offline progression (AFK). Even without staying online for extended periods, players can continue to accumulate resources, materials, and experience. Upon returning, they can further develop their progression through crafting, trading, equipment enhancement, and upgrade modules, gradually shaping their own unique growth path. Equipment comes in multiple rarities with randomized affix combinations, significantly affecting character roles and combat strategies.
+**Run your own base.** Assign heroes to the facilities of your wasteland base to produce materials and craft gear. Production and AFK activities continue while you are offline, so you can check in whenever it suits you.
 
-In addition, the game features a guild-like system called the “Terminal User Network,” allowing players to team up with like-minded companions. During dungeon exploration, players can also make use of the “Support Hero” system to borrow powerful heroes from other players, providing crucial assistance on their epic journeys.
+**Live alongside others.** Chat in multilingual channels, visit other players' reception rooms, and join a Terminal User Network to complete commissions together.
 
-The world contains a large number of randomly generated enemies, dungeons, and exploration locations. A significant portion of this content is derived from templates and data contributed by the player community, allowing the world to continuously expand and remain fresh. The game also offers multilingual chat channels, enabling all players to communicate, share, and discuss in a friendly and open environment.
+**Explore outside the city.** Enter dungeons alone or with up to two other players and fight turn-based card battles. You can borrow support heroes from other players, and follow the main story at your own pace.
 
-Whether you enjoy deep optimization, immersive worldbuilding, or simply logging in occasionally to check on your progress, Terminal Ark provides a space where you can play at your own pace, relax, and grow steadily.
+Terminal Ark runs in your browser, with nothing to download. Part of its content, such as dungeon lore and equipment names, comes from the player community.
 
-
-### Click [Terminal Ark](https://www.terminal-ark.com/) to step into the Ark and save the world!
+### Click [Terminal Ark](https://www.terminal-ark.com/) to enter the city.
 
 ### Bug Report & Suggestions
 

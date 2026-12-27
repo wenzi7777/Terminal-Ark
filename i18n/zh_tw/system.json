@@ -268,5 +268,15 @@
   "unknown-rare-lower-armor": "未知的稀有下身裝甲",
   "unknown-rare-pool-equipment": "不明的稀有獎池裝備",
   "unknown-rare-upgrade-module": "未知的稀有升級模組",
-  "unknown-rare-upper-armor": "未知的稀有上身裝甲"
+  "unknown-rare-upper-armor": "未知的稀有上身裝甲",
+  "overclocking-v4-targets": "{{players}} 玩家在列隊中",
+  "overclocking-v4-confirm": "消耗 {{cache}} Cache，為目前 {{players}} 位玩家縮短 {{minutes}} 分鐘。確定發動？",
+  "overclocking-v4-queue-up": "排隊超頻計算",
+  "overclocking-v4-queued": "已加入排隊，目前這次結束後自動開始。",
+  "overclocking-v4-started": "超頻計算已啟動。",
+  "overclocking-v4-waiting": "排隊中",
+  "overclocking-v4-aftermath": "剛結束，現在開始 AFK 也會縮短",
+  "overclocking-v4-activations": "超頻發動紀錄",
+  "overclocking-v4-thank": "送聲望",
+  "overclocking-v4-rules": "目前 {{players}} 玩家在列隊中。結束後 {{aftermath}} 分鐘內開始的 AFK 也會縮短，每次發動每人一次。每人每天被縮短的時間中，前 {{hours}} 小時會計入 Swap 與訊號鎖定，其他掉落不受影響。"
 }

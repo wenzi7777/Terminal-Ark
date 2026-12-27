@@ -268,5 +268,15 @@
   "unknown-rare-lower-armor": "未知のレア下半身アーマー",
   "unknown-rare-pool-equipment": "不明なレアプール装備",
   "unknown-rare-upgrade-module": "未知のレアアップグレードモジュール",
-  "unknown-rare-upper-armor": "未知のレア上半身アーマー"
+  "unknown-rare-upper-armor": "未知のレア上半身アーマー",
+  "overclocking-v4-targets": "{{players}} 人のプレイヤーが待機列にいます",
+  "overclocking-v4-confirm": "{{cache}} Cache を消費し、現在 {{players}} 人の所要時間を {{minutes}} 分短縮します。開始しますか？",
+  "overclocking-v4-queue-up": "オーバークロックを予約",
+  "overclocking-v4-queued": "予約しました。現在の処理が終わると自動で始まります。",
+  "overclocking-v4-started": "オーバークロックを開始しました。",
+  "overclocking-v4-waiting": "待機中",
+  "overclocking-v4-aftermath": "終了直後：今から始める AFK も短縮されます",
+  "overclocking-v4-activations": "オーバークロックの記録",
+  "overclocking-v4-thank": "名声を贈る",
+  "overclocking-v4-rules": "現在 {{players}} 人のプレイヤーが待機列にいます。終了後 {{aftermath}} 分以内に始めた AFK も、発動ごとに一人一回短縮されます。短縮時間のうち Swap と信号ロックに反映されるのは、一人一日 {{hours}} 時間までです。他のドロップには影響しません。"
 }

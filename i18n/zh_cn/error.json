@@ -420,5 +420,15 @@
   "error-story-battle-run-missing": "找不到这次的战斗记录。",
   "error-story-battle-wave-invalid": "战斗数据有误，请重新挑战。",
   "error-battle-not-active": "这场战斗已经结束。",
-  "error-encounter-survive-turns-invalid": "战斗设置有误。"
+  "error-encounter-survive-turns-invalid": "战斗设置有误。",
+  "error-feature-not-available": "这个功能目前没有开放。",
+  "error-mission-nothing-to-claim": "没有可领取的奖励。",
+  "error-invalid-lock-target": "不能锁定这个物品。",
+  "error-cache-sync-daily-limit": "今天用 Cache 恢复同步率的额度已用完。",
+  "error-overclocking-queue-full": "超频排队已满，请稍后再试。",
+  "error-compiler-item-not-accepted": "编译器不收这个物品。",
+  "error-compiler-rate-changed": "汇率刚刚变差，已取消，物品没有扣除。请确认新的预估后再试。",
+  "error-insufficient-items-or-items-locked": "物品不足或已上锁。",
+  "error-invalid-parameters": "请求内容无效。",
+  "error-afk-sync-finish-not-available": "这场 AFK 不能用同步率完成。"
 }
