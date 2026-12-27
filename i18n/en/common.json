@@ -3303,6 +3303,7 @@
   "mission-locked": "Locked",
   "mission-resets-hours": "Resets in {{hours}}h {{minutes}}m",
   "mission-reset-hint": "Resets at 00:00 JST. Unclaimed rewards are lost.",
+  "mission-guest-hint": "Bind an email to claim rewards.",
   "mission-claim-all": "Claim all · {{cache}} Cache",
   "mission-nothing-to-claim": "Nothing to claim",
   "mission-claim-success": "Received {{cache}} Cache",

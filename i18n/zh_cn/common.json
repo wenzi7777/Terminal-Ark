@@ -3303,6 +3303,7 @@
   "mission-locked": "未达成",
   "mission-resets-hours": "{{hours}} 小时 {{minutes}} 分后重置",
   "mission-reset-hint": "每天 0 点（日本时间）重置，未领取的奖励不会保留。",
+  "mission-guest-hint": "绑定 Email 后才能领取奖励。",
   "mission-claim-all": "全部领取 · {{cache}} Cache",
   "mission-nothing-to-claim": "没有可领取的奖励",
   "mission-claim-success": "获得 {{cache}} Cache",
