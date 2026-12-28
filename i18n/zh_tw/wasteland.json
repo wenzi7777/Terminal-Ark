@@ -115,6 +115,9 @@
   "afk-currency-chance": "{{chance}}% 機率獲得 {{amount}}",
   "afk-currency-range": "{{low}}～{{high}}（平均 {{average}}）",
   "wasteland-change-strategy": "更換",
+  "trading-strategy-bonus": "{{chance}}% 機率加量至 {{amount}}",
+  "trading-strategy-time": "每單時間",
+  "trading-strategy-note": "交付訂單時才會消耗材料；材料在加工站製作。",
   "wasteland-strategy-current": "目前策略",
   "wasteland-strategy-select": "選擇",
   "wasteland-pause-reason-no-agent": "需要派駐代理人",
@@ -133,5 +136,9 @@
   "afk-sync-finished": "AFK 已完成，消耗 {{cost}} 同步率",
   "overclocking-switch-to-sync": "轉換成超載同調",
   "overclocking-switch-to-overclock": "轉換成超頻計算",
-  "afk-sync-finish-hint": "消耗神經連線同步率立刻完成本次 AFK"
+  "afk-sync-finish-hint": "消耗神經連線同步率立刻完成本次 AFK",
+  "afk-finish-cost": "立刻完成的花費",
+  "afk-finish-unavailable": "不可用",
+  "afk-overload-sync": "超載同調",
+  "afk-overclocking": "超頻計算"
 }

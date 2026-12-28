@@ -1,7 +1,4 @@
 {
-  "broken-hero-upgrade-core": "損傷した英雄アップグレードコア",
-  "broken-hero-upgrade-core-description": "[ヒーロー素材] ヒーロー画面で使用。1個につき経験値64,000を獲得できます。",
-  "broken-hero-upgrade-core-lore": "データの一部が破損した劣化版の成長コア。まだ機能はするが、圧縮前の学習データはごく一部しか残っていない。",
   "hero-details": "英雄詳細",
   "hero-exp-preview": "経験値プレビュー",
   "hero-hp": "最大HP",
@@ -25,7 +22,7 @@
   "hero-upgrade-core": "英雄アップグレードコア",
   "hero-upgrade-core-amount-available": "英雄アップグレードコアの所持数",
   "hero-upgrade-core-clear-selection": "選択をクリア",
-  "hero-upgrade-core-description": "[Hero Material] Use on the Heroes screen. Each core grants 256,000 EXP.",
+  "hero-upgrade-core-description": "[ヒーロー素材] ヒーローの序盤のRank強化に使用。製造ステーションでResonance Hero Upgrade Coreにも合成できる。",
   "hero-upgrade-core-locked-notice": "英雄アップグレードコアがロックされているため、使用できません。",
   "hero-upgrade-core-lore": "A standard growth core made by compressing combat data and personality samples into a stable format for rapid hero progression.",
   "hero-upgrade-core-selected": "選択中",
@@ -72,7 +69,7 @@
   "hero-attunement": "同調レベル",
   "attunement-rank-label": "同調 {{level}}",
   "hero-seal-name": "{{name}}の信物",
-  "hero-seal-description": "英雄専用の信物。1個で同調を1段階強化。同調5に達した英雄の余剰信物は調達部で交換できます。",
+  "hero-seal-description": "[信物] このキャラクターの同調を1段階上げる。最大5段階。最大到達後、余った信物は調達部で調達証に変換できる。",
   "attunement-bonus": "支援ダメージ・回復・シールド +{{percent}}%",
   "attunement-effect-description": "この英雄の支援指令のダメージ・回復・シールドをわずかに強化します。",
   "attunement-current-effect": "現在の増幅",
@@ -152,5 +149,6 @@
   "hero-seal-otto": "Ottoの信物",
   "finn": "Finn",
   "hero-title-finn": "おはよう、外縁",
-  "hero-seal-finn": "Finnの信物"
+  "hero-seal-finn": "Finnの信物",
+  "hero-seal-lore": "くれるものは人それぞれ。ボタンの人もいれば、何度も折りたたまれた紙の人もいる。"
 }

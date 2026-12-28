@@ -8,6 +8,8 @@
   "chat-mod-terminal": "聊天管理終端外觀",
   "chat-mod-terminal-description": "帶有管理標識的終端主題：主頁換成深海藍配色與聲納背景，並改變 ChatNet 發言框與個人頁面外觀。",
   "chat-network": "聊天網路",
+  "chat-mention": "提及",
+  "chat-new-messages": "有新訊息",
   "chat-reply-action": "回覆",
   "chat-reply-target-not-found": "找不到要回覆的訊息",
   "chat-reply-target-wrong-channel": "無法回覆其他頻道的訊息",

@@ -115,6 +115,9 @@
   "afk-currency-chance": "{{chance}}% chance of {{amount}}",
   "afk-currency-range": "{{low}}–{{high}} (avg {{average}})",
   "wasteland-change-strategy": "Change",
+  "trading-strategy-bonus": "{{chance}}% chance of {{amount}}",
+  "trading-strategy-time": "Time per order",
+  "trading-strategy-note": "Materials are used when you deliver an order. Make them at the Processing Station.",
   "wasteland-strategy-current": "Current",
   "wasteland-strategy-select": "Select",
   "wasteland-pause-reason-no-agent": "Assign an agent",
@@ -133,5 +136,9 @@
   "afk-sync-finished": "AFK finished. {{cost}} sync spent.",
   "overclocking-switch-to-sync": "Switch to Overload Attunement",
   "overclocking-switch-to-overclock": "Switch to Overclocking",
-  "afk-sync-finish-hint": "Spend neural sync to finish this AFK now"
+  "afk-sync-finish-hint": "Spend neural sync to finish this AFK now",
+  "afk-finish-cost": "Cost to finish instantly",
+  "afk-finish-unavailable": "Unavailable",
+  "afk-overload-sync": "Overload Attunement",
+  "afk-overclocking": "Overclocking"
 }

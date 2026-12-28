@@ -467,7 +467,7 @@
   "sme-presets-tools": "預設／工具",
   "sme-range": "射程",
   "sme-range-audit-fail": "✗ {{className}} 無覆蓋",
-  "sme-range-audit-ok": "✓ {{className}} 最佳={{count}} @{{x}},{{y}} 面向{{facing}}",
+  "sme-range-audit-ok": "{{className}} 最佳={{count}} @{{x}},{{y}} 面向{{facing}}",
   "sme-range-cell": "格子 {{x}},{{y}}",
   "sme-range-checker": "射程覆蓋檢查",
   "sme-range-facing-count": "面向{{facing}}：{{count}} 格路徑",

@@ -8,6 +8,8 @@
   "chat-mod-terminal": "聊天管理终端外观",
   "chat-mod-terminal-description": "带有管理标识的终端主题：主页换成深海蓝配色与声呐背景，并改变 ChatNet 发言框与个人页面外观。",
   "chat-network": "聊天网络",
+  "chat-mention": "提及",
+  "chat-new-messages": "有新消息",
   "chat-reply-action": "回复",
   "chat-reply-target-not-found": "找不到要回复的消息",
   "chat-reply-target-wrong-channel": "无法回复其他频道的消息",

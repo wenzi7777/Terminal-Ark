@@ -115,6 +115,9 @@
   "afk-currency-chance": "{{chance}}% の確率で {{amount}}",
   "afk-currency-range": "{{low}}～{{high}}（平均 {{average}}）",
   "wasteland-change-strategy": "変更",
+  "trading-strategy-bonus": "{{chance}}% の確率で {{amount}} に増量",
+  "trading-strategy-time": "1件の所要時間",
+  "trading-strategy-note": "素材は納品時に消費されます。素材は加工ステーションで作れます。",
   "wasteland-strategy-current": "現在の戦略",
   "wasteland-strategy-select": "選択",
   "wasteland-pause-reason-no-agent": "エージェントの配置が必要",
@@ -133,5 +136,9 @@
   "afk-sync-finished": "AFK が完了しました。同期率を {{cost}} 消費しました。",
   "overclocking-switch-to-sync": "オーバーロード同調に切り替え",
   "overclocking-switch-to-overclock": "オーバークロックに切り替え",
-  "afk-sync-finish-hint": "神経接続の同期率を消費して、この AFK を今すぐ完了します"
+  "afk-sync-finish-hint": "神経接続の同期率を消費して、この AFK を今すぐ完了します",
+  "afk-finish-cost": "即時完了のコスト",
+  "afk-finish-unavailable": "利用不可",
+  "afk-overload-sync": "オーバーロード同調",
+  "afk-overclocking": "オーバークロック"
 }

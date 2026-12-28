@@ -1,7 +1,4 @@
 {
-  "broken-hero-upgrade-core": "Damaged Hero Upgrade Core",
-  "broken-hero-upgrade-core-description": "[Hero Material] Use on the Heroes screen. Each core grants 64,000 EXP.",
-  "broken-hero-upgrade-core-lore": "A degraded growth core with corrupted data fragments. It still works, but only a fraction of the original training data survived compression.",
   "hero-details": "Hero Details",
   "hero-exp-preview": "EXP Preview",
   "hero-hp": "Max HP",
@@ -25,7 +22,7 @@
   "hero-upgrade-core": "Hero Upgrade Core",
   "hero-upgrade-core-amount-available": "Hero Upgrade Core Amount Available",
   "hero-upgrade-core-clear-selection": "Clear Selection",
-  "hero-upgrade-core-description": "[Hero Material] Use on the Heroes screen. Each core grants 256,000 EXP.",
+  "hero-upgrade-core-description": "[Hero Material] Used for a hero's early Rank upgrades. Can also be made into Resonance Hero Upgrade Cores at the Manufacturing Station.",
   "hero-upgrade-core-locked-notice": "Please notice that your hero upgrade core is locked and cannot be used.",
   "hero-upgrade-core-lore": "A standard growth core made by compressing combat data and personality samples into a stable format for rapid hero progression.",
   "hero-upgrade-core-selected": "Selected",
@@ -72,7 +69,7 @@
   "hero-attunement": "Attunement",
   "attunement-rank-label": "Attunement {{level}}",
   "hero-seal-name": "{{name}}'s Keepsake",
-  "hero-seal-description": "A personal keepsake. Consume one to raise this hero's Attunement. Convert at Procurement only after reaching Attunement 5.",
+  "hero-seal-description": "[Keepsake] Raises this character's Attunement by 1, up to 5. Once maxed, spare keepsakes can be converted into procurement vouchers at the Store.",
   "attunement-bonus": "Support damage, healing and shield +{{percent}}%",
   "attunement-effect-description": "Slightly boosts this hero's support command damage, healing, and shields.",
   "attunement-current-effect": "Current boost",
@@ -152,5 +149,6 @@
   "hero-seal-otto": "Otto's Keepsake",
   "finn": "Finn",
   "hero-title-finn": "Good Morning, Outer Ring",
-  "hero-seal-finn": "Finn's Keepsake"
+  "hero-seal-finn": "Finn's Keepsake",
+  "hero-seal-lore": "Everyone gives something different. Some give a button, some a piece of paper folded many times over."
 }

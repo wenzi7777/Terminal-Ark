@@ -1,7 +1,4 @@
 {
-  "broken-hero-upgrade-core": "已毀損英雄升級核心",
-  "broken-hero-upgrade-core-description": "[英雄素材] 在英雄頁使用，每個提供 64000 經驗點。",
-  "broken-hero-upgrade-core-lore": "一個資料已經部分毀損的劣化版升級核心，仍然能夠使用，但壓縮前的訓練資料只保留了一小部分。",
   "hero-details": "英雄詳情",
   "hero-exp-preview": "經驗預覽",
   "hero-hp": "最大生命",
@@ -25,7 +22,7 @@
   "hero-upgrade-core": "英雄升級核心",
   "hero-upgrade-core-amount-available": "英雄升級核心可用數量",
   "hero-upgrade-core-clear-selection": "清空已選",
-  "hero-upgrade-core-description": "[英雄素材] 在英雄頁使用，每個提供 256000 經驗點。",
+  "hero-upgrade-core-description": "[英雄素材] 英雄前期升階用。也可在製造站合成諧振英雄升級核心。",
   "hero-upgrade-core-locked-notice": "請注意，你的英雄升級核心已被鎖定，無法使用。",
   "hero-upgrade-core-lore": "將戰鬥資料與人格樣本壓縮成穩定格式後形成的標準升級核心，通常用於快速推送英雄的基礎成長。",
   "hero-upgrade-core-selected": "已選",
@@ -72,7 +69,7 @@
   "hero-attunement": "同調等級",
   "attunement-rank-label": "同調 {{level}}",
   "hero-seal-name": "{{name}} 的信物",
-  "hero-seal-description": "角色專屬信物。每枚可提升該角色一階同調；達到同調 5 後，可在採購部轉化多餘信物。",
+  "hero-seal-description": "[信物] 可提升該角色 1 階同調，最高 5 階。滿階後多的可在採購部換成採購憑證。",
   "attunement-bonus": "支援傷害、治療與護盾 +{{percent}}%",
   "attunement-effect-description": "小幅強化此英雄支援指令的傷害、治療與護盾。",
   "attunement-current-effect": "目前增幅",
@@ -152,5 +149,6 @@
   "hero-seal-otto": "Otto 的信物",
   "finn": "Finn",
   "hero-title-finn": "外圍早安",
-  "hero-seal-finn": "Finn 的信物"
+  "hero-seal-finn": "Finn 的信物",
+  "hero-seal-lore": "每個人給的東西都不一樣，有的是鈕扣，有的是一張摺了很多次的紙。"
 }

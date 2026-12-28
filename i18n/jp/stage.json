@@ -467,7 +467,7 @@
   "sme-presets-tools": "プリセット／ツール",
   "sme-range": "射程",
   "sme-range-audit-fail": "✗ {{className}} なし",
-  "sme-range-audit-ok": "✓ {{className}} 最良={{count}} @{{x}},{{y}} f{{facing}}",
+  "sme-range-audit-ok": "{{className}} 最良={{count}} @{{x}},{{y}} f{{facing}}",
   "sme-range-cell": "マス {{x}},{{y}}",
   "sme-range-checker": "射程チェック",
   "sme-range-facing-count": "向き{{facing}}：経路{{count}}マス",

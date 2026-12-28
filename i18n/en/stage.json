@@ -467,7 +467,7 @@
   "sme-presets-tools": "Presets / tools",
   "sme-range": "Range",
   "sme-range-audit-fail": "✗ {{className}} none",
-  "sme-range-audit-ok": "✓ {{className}} best={{count}} @{{x}},{{y}} f{{facing}}",
+  "sme-range-audit-ok": "{{className}} best={{count}} @{{x}},{{y}} f{{facing}}",
   "sme-range-cell": "cell {{x}},{{y}}",
   "sme-range-checker": "Range checker",
   "sme-range-facing-count": "f{{facing}}: {{count}} path tiles",

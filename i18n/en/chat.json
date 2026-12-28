@@ -8,6 +8,8 @@
   "chat-mod-terminal": "Chat Mod Terminal Appearance",
   "chat-mod-terminal-description": "A moderation-themed terminal skin: gives the home screen deep-sea blue colors and sonar rings and changes ChatNet bubbles and profile pages.",
   "chat-network": "Chat Network",
+  "chat-mention": "Mention",
+  "chat-new-messages": "New messages",
   "chat-reply-action": "Reply",
   "chat-reply-target-not-found": "The message you are replying to could not be found",
   "chat-reply-target-wrong-channel": "Cannot reply to a message from another channel",
