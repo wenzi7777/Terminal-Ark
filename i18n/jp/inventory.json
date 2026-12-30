@@ -61,7 +61,7 @@
   "currency-swap-lore": "Swapはターミナルネットワークの日常通貨。Cacheから交換するか、派遣、チェックイン、ダンジョン、AFKで入手できる。デコーダー、トレーサー、一般物資の購入に使える。",
   "inbox-source-other": "システム配布",
   "inbox-source-gacha": "シグナル・ハイジャック",
-  "inbox-source-bind-email": "メール連携報酬",
+  "inbox-source-bind-email": "アカウント認証報酬",
   "inbox-source-pwa-install": "アプリインストール報酬",
   "inbox-source-commission-pool": "ネットワーク委託報酬",
   "inbox-source-boss-loot": "ボス戦利品",

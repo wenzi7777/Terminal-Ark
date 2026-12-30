@@ -61,7 +61,7 @@
   "currency-swap-lore": "Swap 是終端網路的日常貨幣，可由 Cache 兌換，或從派遣、簽到、地下城與 AFK 取得。可以用來購買解碼器、追蹤器與一般補給。",
   "inbox-source-other": "系統發送",
   "inbox-source-gacha": "訊號劫持",
-  "inbox-source-bind-email": "綁定 Email 獎勵",
+  "inbox-source-bind-email": "帳號驗證獎勵",
   "inbox-source-pwa-install": "安裝應用獎勵",
   "inbox-source-commission-pool": "網路委託獎池",
   "inbox-source-boss-loot": "首領戰利品",

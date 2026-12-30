@@ -251,6 +251,7 @@
   "terminal-signal-amplifier": "终端信号增幅器",
   "terminal-type-app": "APP 模式",
   "terminal-type-browser": "浏览器模式",
+  "terminal-type-desktop": "桌面版",
   "terminal-type-current": "当前模式",
   "terminal-type-indicator": "终端类型",
   "unknown": "未知",

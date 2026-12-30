@@ -218,7 +218,7 @@
   "error-network-rpc-unavailable": "ネットワークサービスは一時的に利用できません。",
   "error-neural-sync-charge-failed": "神経同期率の消費に失敗しました。",
   "error-neural-sync-full": "同期率が上限のため、回復アイテムを使用できません。",
-  "error-neural-sync-overflow": "使用すると同期率上限を超えるため使用できません。",
+  "error-neural-sync-overflow": "回復すると 999 を超えます。同期率は 999 までしか回復できません。",
   "error-no-acceleration-needed": "加速不要 - すでに回収可能です",
   "error-no-access-token": "本日分の存取權杖(アクセストークン)が残っていません。",
   "error-no-active-afk-players": "現在AFK中のプレイヤーがいないため、使用できません。",
@@ -735,5 +735,17 @@
   "error-template-too-dense": "ゲームデータに問題があります。管理者にご報告ください。",
   "error-trigger-effects-invalid": "ゲームデータに問題があります。管理者にご報告ください。",
   "error-trigger-invalid": "ゲームデータに問題があります。管理者にご報告ください。",
-  "error-tuner-invalid": "ゲームデータに問題があります。管理者にご報告ください。"
+  "error-tuner-invalid": "ゲームデータに問題があります。管理者にご報告ください。",
+  "error-steam-ticket-failed": "Steam から応答がありません。Steam がオンラインか確認して、もう一度お試しください。",
+  "error-steam-ticket-invalid": "Steam のログインを確認できませんでした。もう一度お試しください。",
+  "error-steam-unavailable": "現在 Steam を利用できません。後でもう一度お試しください。",
+  "error-steam-link-expired": "時間切れです。もう一度お試しください。",
+  "error-steam-already-linked": "この Steam アカウントは、すでに別の Terminal Ark アカウントと連携されています。",
+  "error-account-has-other-steam": "このアカウントは、すでに別の Steam アカウントと連携されています。",
+  "error-steam-account-not-found": "このメールアドレスのアカウントはありません。入力内容を確認するか、戻って新しく始めてください。",
+  "error-steam-email-mismatch": "このメールアドレスは、ログイン中のアカウントのものではありません。",
+  "error-steam-email-code-required": "Steam と連携する前に、メールアドレスを確認してください。",
+  "error-steam-cooldown": "この Steam アカウントは最近、アカウント削除または連携解除されました。{{date}} 以降に再び使えます。",
+  "error-steam-unlink-needs-email": "このアカウントにはメールアドレスがないため、連携を解除するとログインできなくなります。",
+  "error-steam-not-linked": "このアカウントは Steam と連携されていません。"
 }

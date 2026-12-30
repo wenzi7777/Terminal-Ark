@@ -218,7 +218,7 @@
   "error-network-rpc-unavailable": "网络服务暂时无法使用。",
   "error-neural-sync-charge-failed": "扣除神经连线同步率失败。",
   "error-neural-sync-full": "神经同步率已达上限，无法使用恢复道具",
-  "error-neural-sync-overflow": "使用后将超过神经同步率上限，无法使用此道具",
+  "error-neural-sync-overflow": "恢复后会超过 999，同步率最高只能恢复到 999。",
   "error-no-acceleration-needed": "无需加速 - 已可收集",
   "error-no-access-token": "今天的存取权杖已经用完了。",
   "error-no-active-afk-players": "目前没有正在进行 AFK 的玩家，无法使用。",
@@ -735,5 +735,17 @@
   "error-template-too-dense": "游戏内容资料有误，请反馈给管理员。",
   "error-trigger-effects-invalid": "游戏内容资料有误，请反馈给管理员。",
   "error-trigger-invalid": "游戏内容资料有误，请反馈给管理员。",
-  "error-tuner-invalid": "游戏内容资料有误，请反馈给管理员。"
+  "error-tuner-invalid": "游戏内容资料有误，请反馈给管理员。",
+  "error-steam-ticket-failed": "Steam 没有响应。请确认 Steam 在线，再试一次。",
+  "error-steam-ticket-invalid": "无法验证 Steam 登录，请再试一次。",
+  "error-steam-unavailable": "Steam 目前无法使用，请稍后再试。",
+  "error-steam-link-expired": "等待时间过长，请再试一次。",
+  "error-steam-already-linked": "这个 Steam 账号已经绑定其他 Terminal Ark 账号。",
+  "error-account-has-other-steam": "这个账号已经绑定其他 Steam 账号。",
+  "error-steam-account-not-found": "没有使用这个 Email 的账号。请确认是否输入正确，或返回开始新游戏。",
+  "error-steam-email-mismatch": "这个 Email 不是目前登录的账号。",
+  "error-steam-email-code-required": "绑定 Steam 前请先通过 Email 验证。",
+  "error-steam-cooldown": "这个 Steam 账号最近才删除账号或解除绑定，{{date}} 之后才能再使用。",
+  "error-steam-unlink-needs-email": "这个账号没有 Email，解除 Steam 后会无法登录。",
+  "error-steam-not-linked": "这个账号没有绑定 Steam。"
 }

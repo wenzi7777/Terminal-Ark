@@ -251,6 +251,7 @@
   "terminal-signal-amplifier": "Terminal Signal Amplifier",
   "terminal-type-app": "APP Mode",
   "terminal-type-browser": "Browser Mode",
+  "terminal-type-desktop": "Desktop App",
   "terminal-type-current": "Current Mode",
   "terminal-type-indicator": "Terminal Type",
   "unknown": "Unknown",

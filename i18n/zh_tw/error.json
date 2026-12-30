@@ -218,7 +218,7 @@
   "error-network-rpc-unavailable": "網路服務暫時無法使用。",
   "error-neural-sync-charge-failed": "扣除神經連線同步率失敗。",
   "error-neural-sync-full": "神經同步率已達上限，無法使用恢復道具",
-  "error-neural-sync-overflow": "使用後將超過神經同步率上限，無法使用此道具",
+  "error-neural-sync-overflow": "恢復後會超過 999，同步率最高只能恢復到 999。",
   "error-no-acceleration-needed": "無需加速 - 已可收集",
   "error-no-access-token": "今天的存取權杖已經用完了。",
   "error-no-active-afk-players": "目前沒有正在進行 AFK 的玩家，無法使用。",
@@ -735,5 +735,17 @@
   "error-template-too-dense": "遊戲內容資料有誤，請回報給管理員。",
   "error-trigger-effects-invalid": "遊戲內容資料有誤，請回報給管理員。",
   "error-trigger-invalid": "遊戲內容資料有誤，請回報給管理員。",
-  "error-tuner-invalid": "遊戲內容資料有誤，請回報給管理員。"
+  "error-tuner-invalid": "遊戲內容資料有誤，請回報給管理員。",
+  "error-steam-ticket-failed": "Steam 沒有回應。請確認 Steam 在線上，再試一次。",
+  "error-steam-ticket-invalid": "無法驗證 Steam 登入，請再試一次。",
+  "error-steam-unavailable": "Steam 目前無法使用，請稍後再試。",
+  "error-steam-link-expired": "等候時間過長，請再試一次。",
+  "error-steam-already-linked": "這個 Steam 帳號已經綁定其他 Terminal Ark 帳號。",
+  "error-account-has-other-steam": "這個帳號已經綁定其他 Steam 帳號。",
+  "error-steam-account-not-found": "沒有使用這個 Email 的帳號。請確認是否輸入正確，或返回開始新遊戲。",
+  "error-steam-email-mismatch": "這個 Email 不是目前登入的帳號。",
+  "error-steam-email-code-required": "綁定 Steam 前請先通過 Email 驗證。",
+  "error-steam-cooldown": "這個 Steam 帳號最近才刪除帳號或解除綁定，{{date}} 之後才能再使用。",
+  "error-steam-unlink-needs-email": "這個帳號沒有 Email，解除 Steam 後會無法登入。",
+  "error-steam-not-linked": "這個帳號沒有綁定 Steam。"
 }

@@ -251,6 +251,7 @@
   "terminal-signal-amplifier": "端末信号増幅器",
   "terminal-type-app": "APPモード",
   "terminal-type-browser": "ブラウザモード",
+  "terminal-type-desktop": "デスクトップ版",
   "terminal-type-current": "現在のモード",
   "terminal-type-indicator": "ターミナルタイプ",
   "unknown": "不明",

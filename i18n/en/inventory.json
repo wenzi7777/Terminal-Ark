@@ -61,7 +61,7 @@
   "currency-swap-lore": "Swap is the everyday currency of the Terminal network, converted from Cache or earned from expeditions, check-ins, Dungeon runs and AFK. It buys decoders, tracers and common supplies.",
   "inbox-source-other": "System Delivery",
   "inbox-source-gacha": "Signal Hijack",
-  "inbox-source-bind-email": "Email Binding Reward",
+  "inbox-source-bind-email": "Account Verification Reward",
   "inbox-source-pwa-install": "App Install Reward",
   "inbox-source-commission-pool": "Network Commission Pool",
   "inbox-source-boss-loot": "Boss Loot",

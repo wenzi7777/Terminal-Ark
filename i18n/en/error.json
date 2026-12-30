@@ -218,7 +218,7 @@
   "error-network-rpc-unavailable": "Network service is temporarily unavailable.",
   "error-neural-sync-charge-failed": "Failed to charge Neural Sync.",
   "error-neural-sync-full": "Neural Sync is full; recovery items cannot be used.",
-  "error-neural-sync-overflow": "Cannot use this item because it would exceed the Neural Sync cap.",
+  "error-neural-sync-overflow": "This would go past 999. Neural Sync can only be restored up to 999.",
   "error-no-acceleration-needed": "No acceleration needed - already ready to collect",
   "error-no-access-token": "You don't have any access tokens left today.",
   "error-no-active-afk-players": "No active AFK players on the server. Overclocking unavailable.",
@@ -735,5 +735,17 @@
   "error-template-too-dense": "Game content data is invalid. Please report this to an admin.",
   "error-trigger-effects-invalid": "Game content data is invalid. Please report this to an admin.",
   "error-trigger-invalid": "Game content data is invalid. Please report this to an admin.",
-  "error-tuner-invalid": "Game content data is invalid. Please report this to an admin."
+  "error-tuner-invalid": "Game content data is invalid. Please report this to an admin.",
+  "error-steam-ticket-failed": "Steam did not respond. Check that Steam is online and try again.",
+  "error-steam-ticket-invalid": "Steam sign-in could not be verified. Please try again.",
+  "error-steam-unavailable": "Steam is unavailable right now. Please try again later.",
+  "error-steam-link-expired": "This took too long. Please try again.",
+  "error-steam-already-linked": "This Steam account is already linked to another Terminal Ark account.",
+  "error-account-has-other-steam": "This account is already linked to a different Steam account.",
+  "error-steam-account-not-found": "No account uses this email. Check the address, or go back and start a new game.",
+  "error-steam-email-mismatch": "This email does not belong to the account you are signed in to.",
+  "error-steam-email-code-required": "Confirm your email before linking Steam.",
+  "error-steam-cooldown": "This Steam account was removed from a Terminal Ark account recently. It can be used again from {{date}}.",
+  "error-steam-unlink-needs-email": "This account has no email, so unlinking Steam would lock the player out.",
+  "error-steam-not-linked": "This account is not linked to Steam."
 }

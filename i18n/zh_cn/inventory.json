@@ -61,7 +61,7 @@
   "currency-swap-lore": "Swap 是终端网络的日常货币，可由 Cache 兑换，或从派遣、签到、地下城与 AFK 取得。可以用来购买解码器、追踪器与一般补给。",
   "inbox-source-other": "系统发送",
   "inbox-source-gacha": "信号劫持",
-  "inbox-source-bind-email": "绑定 Email 奖励",
+  "inbox-source-bind-email": "账号验证奖励",
   "inbox-source-pwa-install": "安装应用奖励",
   "inbox-source-commission-pool": "网络委托奖池",
   "inbox-source-boss-loot": "首领战利品",
