@@ -522,5 +522,18 @@
   "assembler-print": "プリント",
   "assembler-missing-blueprint": "設計図が足りません",
   "assembler-missing-memory": "Memoryが足りません",
-  "assembler-missing-solvent": "溶剤が足りません"
+  "assembler-missing-solvent": "溶剤が足りません",
+  "rest-mood-base": "レベル {{level}} の基本回復",
+  "rest-mood-care": "ケアスキルの補正",
+  "rest-mood-comfort": "快適度の補正",
+  "rest-mood-idle": "待機中の回復（比較）",
+  "rest-mood-residents": "休息中",
+  "rest-mood-full-at": "{{time}} に全回復",
+  "rest-mood-full": "全回復済み",
+  "rest-mood-waiting": "休息が必要な待機メンバー",
+  "rest-mood-nobody-waiting": "待機中のヒーローは全員気分が全回復しています。",
+  "rest-mood-plan": "入室予定：{{names}}",
+  "rest-mood-beds-busy": "ベッドはすべて回復中です。全回復してから手配できます。",
+  "rest-mood-arrange": "入室させる",
+  "rest-mood-arranged": "{{count}} 人を入室させました。"
 }

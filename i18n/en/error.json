@@ -425,7 +425,6 @@
   "error-mission-nothing-to-claim": "There is nothing to claim.",
   "error-invalid-lock-target": "This item cannot be locked on.",
   "error-cache-sync-daily-limit": "You have reached the daily limit for restoring sync with Cache.",
-  "error-overclocking-queue-full": "The overclocking queue is full. Try again later.",
   "error-compiler-item-not-accepted": "The compiler does not accept this item.",
   "error-compiler-rate-changed": "The rate just got worse, so this was cancelled and no items were taken. Check the new estimate and try again.",
   "error-insufficient-items-or-items-locked": "Not enough items, or the items are locked.",
@@ -747,5 +746,7 @@
   "error-steam-email-code-required": "Confirm your email before linking Steam.",
   "error-steam-cooldown": "This Steam account was removed from a Terminal Ark account recently. It can be used again from {{date}}.",
   "error-steam-unlink-needs-email": "This account has no email, so unlinking Steam would lock the player out.",
-  "error-steam-not-linked": "This account is not linked to Steam."
+  "error-steam-not-linked": "This account is not linked to Steam.",
+  "error-resource-dungeon-solo": "This is a solo resource dungeon and cannot be joined.",
+  "error-resource-dungeon-not-cleared": "Clear this dungeon yourself once before using proxy operations."
 }

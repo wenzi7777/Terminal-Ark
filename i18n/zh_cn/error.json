@@ -425,7 +425,6 @@
   "error-mission-nothing-to-claim": "没有可领取的奖励。",
   "error-invalid-lock-target": "不能锁定这个物品。",
   "error-cache-sync-daily-limit": "今天用 Cache 恢复同步率的额度已用完。",
-  "error-overclocking-queue-full": "超频排队已满，请稍后再试。",
   "error-compiler-item-not-accepted": "编译器不收这个物品。",
   "error-compiler-rate-changed": "汇率刚刚变差，已取消，物品没有扣除。请确认新的预估后再试。",
   "error-insufficient-items-or-items-locked": "物品不足或已上锁。",
@@ -747,5 +746,7 @@
   "error-steam-email-code-required": "绑定 Steam 前请先通过 Email 验证。",
   "error-steam-cooldown": "这个 Steam 账号最近才删除账号或解除绑定，{{date}} 之后才能再使用。",
   "error-steam-unlink-needs-email": "这个账号没有 Email，解除 Steam 后会无法登录。",
-  "error-steam-not-linked": "这个账号没有绑定 Steam。"
+  "error-steam-not-linked": "这个账号没有绑定 Steam。",
+  "error-resource-dungeon-solo": "这是单人的资源地下城，无法加入。",
+  "error-resource-dungeon-not-cleared": "要先亲自通关一次，才能使用代理作战。"
 }

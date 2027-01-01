@@ -522,5 +522,18 @@
   "assembler-print": "Print",
   "assembler-missing-blueprint": "Not enough blueprints",
   "assembler-missing-memory": "Not enough Memory",
-  "assembler-missing-solvent": "Not enough solvent"
+  "assembler-missing-solvent": "Not enough solvent",
+  "rest-mood-base": "Base recovery at level {{level}}",
+  "rest-mood-care": "Care skill bonus",
+  "rest-mood-comfort": "Comfort bonus",
+  "rest-mood-idle": "Recovery on standby (for comparison)",
+  "rest-mood-residents": "Resting",
+  "rest-mood-full-at": "Full at {{time}}",
+  "rest-mood-full": "Fully rested",
+  "rest-mood-waiting": "On Standby, Needs Rest",
+  "rest-mood-nobody-waiting": "Everyone on standby is fully rested.",
+  "rest-mood-plan": "Will move in: {{names}}",
+  "rest-mood-beds-busy": "Every bed is taken by someone still recovering.",
+  "rest-mood-arrange": "Move In",
+  "rest-mood-arranged": "{{count}} moved in."
 }

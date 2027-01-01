@@ -522,5 +522,18 @@
   "assembler-print": "列印",
   "assembler-missing-blueprint": "藍圖不足",
   "assembler-missing-memory": "Memory 不足",
-  "assembler-missing-solvent": "溶劑不足"
+  "assembler-missing-solvent": "溶劑不足",
+  "rest-mood-base": "{{level}} 級基礎恢復",
+  "rest-mood-care": "照護技能加成",
+  "rest-mood-comfort": "舒適度加成",
+  "rest-mood-idle": "待命時恢復（對照）",
+  "rest-mood-residents": "休息中",
+  "rest-mood-full-at": "{{time}} 回滿",
+  "rest-mood-full": "已回滿",
+  "rest-mood-waiting": "待命中需要休息",
+  "rest-mood-nobody-waiting": "待命中的英雄心情都已回滿。",
+  "rest-mood-plan": "將安排入住：{{names}}",
+  "rest-mood-beds-busy": "床位都有人在恢復，等他們回滿後再安排。",
+  "rest-mood-arrange": "安排入住",
+  "rest-mood-arranged": "已安排 {{count}} 位英雄入住。"
 }

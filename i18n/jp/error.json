@@ -425,7 +425,6 @@
   "error-mission-nothing-to-claim": "受け取れる報酬はありません。",
   "error-invalid-lock-target": "このアイテムはロックできません。",
   "error-cache-sync-daily-limit": "Cache による同期率回復は本日の上限に達しました。",
-  "error-overclocking-queue-full": "オーバークロックの予約がいっぱいです。後でもう一度お試しください。",
   "error-compiler-item-not-accepted": "このアイテムは変換できません。",
   "error-compiler-rate-changed": "レートが悪化したため取り消しました。アイテムは消費されていません。新しい予想を確認してください。",
   "error-insufficient-items-or-items-locked": "アイテムが不足しているか、ロックされています。",
@@ -747,5 +746,7 @@
   "error-steam-email-code-required": "Steam と連携する前に、メールアドレスを確認してください。",
   "error-steam-cooldown": "この Steam アカウントは最近、アカウント削除または連携解除されました。{{date}} 以降に再び使えます。",
   "error-steam-unlink-needs-email": "このアカウントにはメールアドレスがないため、連携を解除するとログインできなくなります。",
-  "error-steam-not-linked": "このアカウントは Steam と連携されていません。"
+  "error-steam-not-linked": "このアカウントは Steam と連携されていません。",
+  "error-resource-dungeon-solo": "一人用の資源ダンジョンのため参加できません。",
+  "error-resource-dungeon-not-cleared": "代理作戦を使うには、一度自分でクリアする必要があります。"
 }
